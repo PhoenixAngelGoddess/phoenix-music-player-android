@@ -1,0 +1,18 @@
+Phoenix Music Player（凤凰音乐）· Android
+Copyright 2026 Phoenix Studio
+
+本工程派生自上游开源项目：
+
+  项目：lyswhut/lx-music-mobile
+  地址：https://github.com/lyswhut/lx-music-mobile
+  基线版本：v1.9.4
+  原作者：落雪无痕（lyswhut）
+
+上游源码依据 Apache License 2.0 发布；本工程完整保留上游著作权与 Apache-2.0
+项下的全部权利，未作删减。Phoenix 品牌名、凤凰图标、关于页与修改说明为本分支
+独立增量内容，不构成对上游代码所有权的主张。
+
+使用边界：本修改版仅限个人学习、研究等非商业用途；禁止任何商业目的使用，
+禁止去除本声明与上游版权信息，禁止将本应用或其资源二次分发牟利。
+
+Apache License 2.0 协议原文见同目录 LICENSE 文件。

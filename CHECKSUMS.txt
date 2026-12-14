@@ -1,0 +1,24 @@
+# Phoenix Music Player v1.9.4 产物校验清单
+# 生成时间: 2026-12-15
+# 目录: Phoenix-Music-Player/（源码根 + apks/ 分包 + 源码备份包）
+# 签名证书 DN: CN=Android Debug, OU=Android, O=Unknown, L=Unknown, ST=Unknown, C=US
+# 签名证书 SHA-256: fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c
+
+## 源码备份包 phoenix-music-player-source-v1.9.4.zip (8172296 字节)
+8f4573bf3ff991bdc1d3b27babf47875331d4679a92ed3435b75e9a2bab1e396  phoenix-music-player-source-v1.9.4.zip
+
+## apks/phoenix-music-player-v1.9.4-arm64-v8a.apk (14310950 字节)
+f97e231cfb82bbfd9b9b88ef8e69db5ab4dcd7bd6714c2b7ebde5e9e231d1ade  apks/phoenix-music-player-v1.9.4-arm64-v8a.apk
+
+## apks/phoenix-music-player-v1.9.4-armeabi-v7a.apk (13304201 字节)
+3500f27de945e77ca32868e3387f92c28ab4233d939d627ecb9a0c3b3bc2285a  apks/phoenix-music-player-v1.9.4-armeabi-v7a.apk
+
+## apks/phoenix-music-player-v1.9.4-universal.apk (29309512 字节)
+3a07248bc450b67ba716e2034e12400c9f6faec476fd468be6167962aeb6b457  apks/phoenix-music-player-v1.9.4-universal.apk
+
+## apks/phoenix-music-player-v1.9.4-x86_64.apk (14635263 字节)
+98075da4c0cb1752dc224e58806c09532b5958c27221603970f7a765a47c4a8d  apks/phoenix-music-player-v1.9.4-x86_64.apk
+
+## apks/phoenix-music-player-v1.9.4-x86.apk (14755080 字节)
+eaacba33bf5244a5e3f485fd37e7c45fe15567bcc03ab9702f7a360872244de1  apks/phoenix-music-player-v1.9.4-x86.apk
+

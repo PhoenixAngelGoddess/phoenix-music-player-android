@@ -1,0 +1,38 @@
+// Phoenix 改造分支：Maven 镜像注入（增量，不修改上游 build.gradle）
+// 通过 `gradle -I init-mirror.gradle` 生效，仅用于受限网络环境下加速依赖下载。
+// 顺序优先：华为云、腾讯云、阿里云（这些镜像代理了 Google Maven / Maven Central / jitpack 常用构件），
+// 最后回退官方仓库，避免在被墙的 dl.google.com 上挂起。
+
+def mirrorRepos = [
+  'https://repo.huaweicloud.com/repository/maven',
+  'https://mirrors.cloud.tencent.com/nexus/repository/maven-public',
+  'https://maven.aliyun.com/repository/google',
+  'https://maven.aliyun.com/repository/central',
+  'https://maven.aliyun.com/repository/gradle-plugin',
+]
+
+settingsEvaluated { settings ->
+  settings.pluginManagement {
+    repositories {
+      mirrorRepos.each { u -> maven { url u } }
+      gradlePluginPortal()
+      google()
+      mavenCentral()
+    }
+  }
+}
+
+allprojects {
+  buildscript {
+    repositories {
+      mirrorRepos.each { u -> maven { url u } }
+      google()
+      mavenCentral()
+    }
+  }
+  repositories {
+    mirrorRepos.each { u -> maven { url u } }
+    google()
+    mavenCentral()
+  }
+}
